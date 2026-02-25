@@ -52,7 +52,7 @@ class NominaTest {
     void sueldoBrutoMenor() {
         nomina = new Nomina();
         double resultado = nomina.calcularSalarioNeto(1500, 0, 0);
-        assertEquals(1350, resultado); // 1500 * 0.90
+        assertEquals(1350, resultado); 
     }
 
     @Test
@@ -60,7 +60,7 @@ class NominaTest {
     () {
         nomina = new Nomina();
         double resultado = nomina.calcularSalarioNeto(1900, 2, 0);
-        // 1900 + (2*50) = 2000 → 15% → 1700
+      
         assertEquals(1700, resultado);
     }
 }

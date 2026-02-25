@@ -20,31 +20,31 @@ public class Nomina {
  */
 	public double calcularSalarioNeto(double base, int anios, int horasExtra) {
 
-	    // Validación de datos inválidos
+	    // validación de datos inválidos
 	    if (base < 0 || anios < 0 || horasExtra < 0) {
 	        return -1;
 	    }
 
-	    // Cálculo sueldo bruto
+	    // cálculo sueldo bruto
 	    double sueldoBruto = base;
 
-	    // Antigüedad
+	    // antigüedad
 	    sueldoBruto += (anios * 50);
 
-	    // Límite horas extra (máximo 10)
+	    // límite horas extra 
 	    if (horasExtra > 10) {
 	        horasExtra = 10;
 	    }
 
 	    sueldoBruto += (horasExtra * 30);
 
-	    // Aplicación de impuestos
+	    // aplicación de impuestos
 	    double sueldoNeto;
 
 	    if (sueldoBruto < 2000) {
-	        sueldoNeto = sueldoBruto * 0.90; // 10% IRPF
+	        sueldoNeto = sueldoBruto * 0.90; 
 	    } else {
-	        sueldoNeto = sueldoBruto * 0.85; // 15% IRPF
+	        sueldoNeto = sueldoBruto * 0.85;
 	    }
 
 	    return sueldoNeto;
